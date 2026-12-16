@@ -1,0 +1,2 @@
+Model: silueta (U-2-Net, Apache-2.0), from the rembg project (MIT).
+Runtime: ONNX Runtime Web (MIT).
