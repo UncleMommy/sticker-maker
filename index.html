@@ -22,6 +22,10 @@ label.sl input{flex:1;accent-color:var(--acc)}
 #view{display:block;margin:auto}
 #status{min-height:1.4em;color:var(--mut)}
 [hidden]{display:none!important}
+@media (min-width:700px){
+main{max-width:1100px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:0 20px;align-items:start}
+h1{grid-column:1/-1}
+}
 </style>
 </head>
 <body>
@@ -45,6 +49,7 @@ label.sl input{flex:1;accent-color:var(--acc)}
 <li><b>Save PNG:</b> saves your sticker with a transparent background.</li>
 </ul>
 </details>
+<div>
 <div class="row">
   <label class="file primary" style="background:var(--acc);color:#fff">Choose picture<input id="file" type="file" accept="image/*" hidden></label>
 </div>
@@ -71,6 +76,7 @@ label.sl input{flex:1;accent-color:var(--acc)}
     <label class="sl">White border <input id="border" type="range" min="0" max="60" value="15"></label>
     <button id="save" class="primary">Save PNG</button>
   </div>
+</div>
 </div>
 </main>
 <script type="module">
