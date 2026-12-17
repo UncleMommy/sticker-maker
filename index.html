@@ -27,6 +27,24 @@ label.sl input{flex:1;accent-color:var(--acc)}
 <body>
 <main>
 <h1>Sticker Maker</h1>
+<details open style="margin:0 0 10px">
+<summary><b>How to use</b> (tap to hide or show)</summary>
+<ul style="padding-left:20px;margin:8px 0">
+<li><b>Choose picture:</b> open a photo, drawing or logo.</li>
+<li><b>Remove: photo:</b> cuts out people, pets and objects.</li>
+<li><b>Remove: plain color:</b> removes a solid background.</li>
+<li><b>Color match slider:</b> for plain color only. Slide right to remove more shades, left to remove fewer, then tap Remove: plain color again.</li>
+<li><b>Original:</b> brings the background back.</li>
+<li><b>Move:</b> scroll around the picture without changing it.</li>
+<li><b>Erase:</b> rub out leftover spots.</li>
+<li><b>Restore:</b> paint back parts that were removed.</li>
+<li><b>Undo:</b> reverses your last change to the cutout.</li>
+<li><b>Brush slider:</b> size of Erase and Restore.</li>
+<li><b>Zoom slider:</b> enlarges the view for detail work.</li>
+<li><b>White border slider:</b> border width. All the way left means no border.</li>
+<li><b>Save PNG:</b> saves your sticker with a transparent background.</li>
+</ul>
+</details>
 <div class="row">
   <label class="file primary" style="background:var(--acc);color:#fff">Choose picture<input id="file" type="file" accept="image/*" hidden></label>
 </div>
